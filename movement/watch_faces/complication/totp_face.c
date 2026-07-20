@@ -64,8 +64,10 @@ typedef struct {
 // Enter your TOTP key data below
 
 static totp_t credentials[] = {
-    CREDENTIAL(2F, "JBSWY3DPEHPK3PXP", SHA1, 30),
+    CREDENTIAL(WS, "H4EIOE2MQ4UXAHKDRO26JSOIRMAG3ULN", SHA1, 30),
     CREDENTIAL(AC, "JBSWY3DPEHPK3PXP", SHA1, 30),
+    CREDENTIAL(PP, "THK75RKMUAMTQQ33", SHA1, 30),
+    
 };
 
 // END OF KEY DATA.

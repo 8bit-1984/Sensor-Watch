@@ -46,6 +46,7 @@
 #include "lis2dw_logging_face.h"
 #include "demo_face.h"
 #include "hello_there_face.h"
+#include "watch_faces/demo/johannes_face.h"
 #include "sunrise_sunset_face.h"
 #include "countdown_face.h"
 #include "sailing_face.h"
@@ -123,6 +124,7 @@
 #include "accel_interrupt_count_face.h"
 #include "metronome_face.h"
 #include "smallchess_face.h"
+#include "watch_faces/demo/johannes_face.h"
 // New includes go above this line.
 
 #endif // MOVEMENT_FACES_H_
