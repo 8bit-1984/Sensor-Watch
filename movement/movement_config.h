@@ -32,17 +32,22 @@ const watch_face_t watch_faces[] = {
     world_clock_face,
     alarm_face,
     countdown_face,
-    stopwatch_face,
+    stock_stopwatch_face,
     sunrise_sunset_face,
     moon_phase_face,
     thermistor_readout_face,
+    wordle_face,
     astronomy_face,
+    /* Secondary Faces */
     preferences_face,
     set_time_face,
-    voltage_face,
-    johannes_face,
     databank_face,
-    totp_face
+    totp_face,
+    voltage_face,
+    finetune_face,
+    nanosec_face,
+    character_set_face
+     /* johannes_face, */
 };
 
 #define MOVEMENT_NUM_FACES (sizeof(watch_faces) / sizeof(watch_face_t))
@@ -53,7 +58,7 @@ const watch_face_t watch_faces[] = {
  * Some folks also like to use this to hide the preferences and time set faces from the normal rotation.
  * If you don't want any faces to be excluded, set this to 0 and a long Mode press will have no effect.
  */
-#define MOVEMENT_SECONDARY_FACE_INDEX (MOVEMENT_NUM_FACES - 6) // or (0)
+#define MOVEMENT_SECONDARY_FACE_INDEX (MOVEMENT_NUM_FACES - 8) // or (0)
 
 /* Custom hourly chime tune. Check movement_custom_signal_tunes.h for options. */
 #define SIGNAL_TUNE_DEFAULT
@@ -65,7 +70,7 @@ const watch_face_t watch_faces[] = {
 #define MOVEMENT_DEFAULT_RED_COLOR 0x0
 
 /* Set to true for 24h mode or false for 12h mode */
-#define MOVEMENT_DEFAULT_24H_MODE false
+#define MOVEMENT_DEFAULT_24H_MODE true
 
 /* Enable or disable the sound on mode button press */
 #define MOVEMENT_DEFAULT_BUTTON_SOUND true
